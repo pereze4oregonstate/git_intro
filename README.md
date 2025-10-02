@@ -1,1 +1,2 @@
 Eduardo Perez
+pereze4@oregonstate.edu
